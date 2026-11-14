@@ -16,7 +16,7 @@ My main stack is Python, Django REST Framework and AWS.
 Veelcode is a coding practice platform that replaces LeetCode-style puzzles with real corporate-style tasks. You get real project files and have to fix a bug or add a feature, like you would on the job.
 
 ### Relly
-Relly helps students, immigrants, and professionals find safe jobs and housing abroad before they move. Employers and landlords post listings, and every listing is approved by an admin before it goes live. I'm building the backend.
+Relly helps students, immigrants, and professionals find safe jobs and housing abroad before they move. Employers and landlords post listings, and every listing is approved by an admin before it goes live.
 
 ## Fun Facts
 - My favorite sport is Chess
