@@ -29,6 +29,6 @@ Relly helps students, immigrants, and professionals find safe jobs and housing a
 
 ### Links & Resume
 
-[LinkedIn](https://www.linkedin.com/in/feruz-nasriddinov/) · [Instagram](https://instagram.com/feruz.nasri) · [Telegram](https://t.me/FeruzND) · [Resume](https://github.com/Feruz-Nasriddinov/Feruz-Nasriddinov/blob/main/Feruz_Nasriddinov_Resume.pdf)
+[LinkedIn](https://www.linkedin.com/in/feruz-nasriddinov/) · [Instagram](https://instagram.com/feruz.nasri) · [Telegram](https://t.me/FeruzND) · [Resume](https://drive.google.com/file/d/1qB4fkPukBF7p0hpKhShkYPVtmBDNfc-x/view?usp=sharing)
 
 ![catppuccin footer](https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true)
